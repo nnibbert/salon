@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARU — студия красоты</title>
+  <meta name="description" content="ARU — студия волос: кератиновое выпрямление, нанопластика, окрашивание, стрижки, укладки и наращивание.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">ARU<span>beauty</span></a>
+      <nav class="nav" aria-label="Главное меню">
+        <a href="index.html" class="is-current">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="booking.html">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow">Студия волос</p>
+        <h1 class="title">Волосы, которые хочется <em>трогать.</em></h1>
+        <p class="lead">Добро пожаловать в ARU. Выпрямляем, восстанавливаем, окрашиваем и стрижём без спешки, с бережными составами и вниманием к каждой пряди.</p>
+        <a href="booking.html" class="btn">Записаться на приём</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- О студии -->
+  <section class="section">
+    <div class="container about">
+      <div class="about__photo reveal">
+        <img src="https://images.unsplash.com/photo-1633381521050-26bb467d9d5a?auto=format&fit=crop&w=900&q=80" alt="Длинные гладкие волосы после ухода в ARU" loading="lazy">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">О студии</p>
+        <h2 class="title">Здоровые волосы <em>без спешки</em></h2>
+        <p class="lead">Мастер сначала смотрит на состояние волос и слушает, что вы хотите, и только потом предлагает процедуру. Работаем на профессиональных составах и честно говорим, если волосам нужен отдых.</p>
+        <ul class="facts">
+          <li><strong>7 лет</strong><span>средний опыт наших мастеров</span></li>
+          <li><strong>10</strong><span>услуг для волос: от кератина до наращивания</span></li>
+          <li><strong>4 мес</strong><span>держится кератиновое выпрямление при правильном уходе</span></li>
+        </ul>
+        <a href="services.html" class="btn btn--ghost">Смотреть услуги</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Призыв к записи -->
+  <section class="section section--soft">
+    <div class="container cta-band reveal">
+      <p class="eyebrow">Первое посещение</p>
+      <h2 class="title">Скидка 10% на любую услугу при <em>первой</em> записи</h2>
+      <p class="lead" style="margin-left:auto;margin-right:auto">Оставьте заявку онлайн, администратор перезвонит в течение 15 минут и подтвердит время.</p>
+      <div class="cta-band__actions">
+        <a href="booking.html" class="btn">Записаться</a>
+        <a href="services.html" class="btn btn--ghost">Все услуги</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">ARU<span>beauty</span></a>
+          <p style="margin-top:14px">Студия волос</p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>+7 (700) 000-00-00</p>
+          <p>г. Кызылорда, ул. Примерная, 12</p>
+        </div>
+        <div>
+          <h4>Часы работы</h4>
+          <p>Ежедневно 10:00–21:00</p>
+          <p>Instagram: @aru.beauty</p>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 ARU beauty studio</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

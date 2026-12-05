@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запись — ARU beauty</title>
+  <meta name="description" content="Онлайн-запись в студию красоты ARU.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">ARU<span>beauty</span></a>
+      <nav class="nav" aria-label="Главное меню">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="booking.html" class="is-current">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container booking">
+
+    <!-- Левая колонка -->
+    <aside class="booking__aside">
+      <p class="eyebrow">Онлайн-запись</p>
+      <h1 class="title">Выберите время <em>для себя</em></h1>
+      <p class="lead">Заполните форму, и администратор перезвонит в течение 15 минут, чтобы подтвердить запись.</p>
+      <div class="booking__circle">
+        <img src="https://images.unsplash.com/photo-1470259078422-826894b933aa?auto=format&fit=crop&w=900&q=80" alt="Лёгкие блестящие волосы после ухода в ARU" loading="lazy">
+      </div>
+      <div class="booking__contacts">
+        <span>+7 (700) 000-00-00</span>
+        <span>Ежедневно 10:00–21:00</span>
+      </div>
+    </aside>
+
+    <!-- Форма -->
+    <div>
+      <form class="form" id="booking-form" novalidate>
+        <div class="field">
+          <label for="name">Ваше имя</label>
+          <input id="name" name="name" type="text" placeholder="Айгерим" autocomplete="name">
+          <span class="field__error"></span>
+        </div>
+
+        <div class="field">
+          <label for="phone">Телефон</label>
+          <input id="phone" name="phone" type="tel" placeholder="+7 (700) 000-00-00" autocomplete="tel" inputmode="tel">
+          <span class="field__error"></span>
+        </div>
+
+        <div class="field field--full">
+          <label for="service">Услуга</label>
+          <select id="service" name="service"></select>
+          <span class="service-hint"></span>
+          <span class="field__error"></span>
+        </div>
+
+        <div class="field">
+          <label for="date">Дата</label>
+          <input id="date" name="date" type="date">
+          <span class="field__error"></span>
+        </div>
+
+        <div class="field">
+          <label for="time">Время</label>
+          <select id="time" name="time"></select>
+          <span class="field__error"></span>
+        </div>
+
+        <div class="field field--full">
+          <label for="master">Мастер</label>
+          <select id="master" name="master">
+            <option value="any">Любой свободный мастер</option>
+            <option value="dana">Дана — кератин, нанопластика, ботокс</option>
+            <option value="madina">Мадина — окрашивание, airtouch</option>
+            <option value="aliya">Алия — стрижки, укладки, наращивание</option>
+          </select>
+        </div>
+
+        <div class="field field--full">
+          <label for="comment">Комментарий</label>
+          <textarea id="comment" name="comment" placeholder="Например: длина волос до лопаток, хочу тёплый оттенок"></textarea>
+        </div>
+
+        <label class="check" for="agree">
+          <input id="agree" name="agree" type="checkbox">
+          <span>Согласна(ен) на обработку персональных данных для записи</span>
+        </label>
+
+        <div class="form__submit">
+          <button class="btn" type="submit">Отправить заявку</button>
+        </div>
+      </form>
+
+      <!-- Сообщение после отправки -->
+      <div class="success" hidden>
+        <p class="eyebrow">Заявка принята</p>
+        <h2 class="title">Спасибо, <em data-s-name></em></h2>
+        <p class="lead">Мы перезвоним в течение 15 минут, чтобы подтвердить запись.</p>
+        <dl>
+          <dt>Услуга</dt><dd data-s-service></dd>
+          <dt>Когда</dt><dd data-s-date></dd>
+          <dt>Телефон</dt><dd data-s-phone></dd>
+        </dl>
+        <button class="btn btn--ghost" type="button" data-new-booking>Записаться ещё</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">ARU<span>beauty</span></a>
+          <p style="margin-top:14px">Студия волос</p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>+7 (700) 000-00-00</p>
+          <p>г. Кызылорда, ул. Примерная, 12</p>
+        </div>
+        <div>
+          <h4>Часы работы</h4>
+          <p>Ежедневно 10:00–21:00</p>
+          <p>Instagram: @aru.beauty</p>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 ARU beauty studio</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги — ARU beauty</title>
+  <meta name="description" content="Услуги для волос и цены студии ARU.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">ARU<span>beauty</span></a>
+      <nav class="nav" aria-label="Главное меню">
+        <a href="index.html">Главная</a>
+        <a href="services.html" class="is-current">Услуги</a>
+        <a href="booking.html">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Заголовок -->
+  <section class="page-top">
+    <div class="container">
+      <p class="eyebrow">Услуги для волос</p>
+      <h1 class="title">Уход, подобранный <em>под ваши волосы</em></h1>
+      <p class="lead">Листайте круги стрелками или свайпом. Выберите услугу и запишитесь в один клик.</p>
+    </div>
+  </section>
+
+  <!-- Карусель услуг (круги создаются из списка в main.js) -->
+  <section class="carousel" data-carousel tabindex="0" aria-label="Карусель услуг">
+    <div class="carousel__stage"></div>
+
+    <div class="container carousel__controls">
+      <button class="c-arrow c-arrow--prev" type="button" aria-label="Предыдущая услуга">←</button>
+      <div class="c-dots"></div>
+      <button class="c-arrow c-arrow--next" type="button" aria-label="Следующая услуга">→</button>
+    </div>
+
+    <div class="container">
+      <div class="c-info" aria-live="polite">
+        <p class="c-info__meta"></p>
+        <h2 class="c-info__title"></h2>
+        <p class="c-info__desc"></p>
+        <a href="booking.html" class="btn c-info__link">Записаться на услугу</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Прайс (строки создаются из того же списка) -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Прайс</p>
+        <h2 class="title">Цены и <em>время</em></h2>
+        <p class="lead">Точная стоимость выпрямления, окрашивания и наращивания зависит от длины и густоты волос. Мастер назовёт её на консультации.</p>
+      </div>
+      <div class="price" data-price></div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">ARU<span>beauty</span></a>
+          <p style="margin-top:14px">Студия волос</p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>+7 (700) 000-00-00</p>
+          <p>г. Кызылорда, ул. Примерная, 12</p>
+        </div>
+        <div>
+          <h4>Часы работы</h4>
+          <p>Ежедневно 10:00–21:00</p>
+          <p>Instagram: @aru.beauty</p>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 ARU beauty studio</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
